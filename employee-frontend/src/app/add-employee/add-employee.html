@@ -1,0 +1,29 @@
+<div class="container">
+
+    <h2>{{ employeeId ? 'Edit Employee' : 'Add Employee' }}</h2>
+
+    <form (ngSubmit)="saveEmployee()">
+        <label>First Name</label>
+        <input type="text" name="firstName" [(ngModel)]="employee.firstName" required>
+
+        <label>Last Name</label>
+        <input type="text" name="lastName" [(ngModel)]="employee.lastName" required>
+
+        <label>Email</label>
+        <input type="email" name="email" [(ngModel)]="employee.email" required>
+
+        <label>Department</label>
+        <input type="text" name="department" [(ngModel)]="employee.department" required>
+
+        <label>Salary</label>
+        <input type="number" name="salary" [(ngModel)]="employee.salary" required>
+
+        <label>Joining Date</label>
+        <input type="date" name="joiningDate" [(ngModel)]="employee.joiningDate" required>
+
+        <button type="submit">
+            {{ employeeId ? 'Update Employee' : 'Add Employee' }}
+        </button>
+
+    </form>
+</div>
